@@ -157,7 +157,7 @@
   "jour": 13,
   "canal": "X",
   "action": "",
-  "texte": "Si vous êtes micro-entrepreneur et que vous ne savez jamais combien vous devez à l'URSSAF à la fin du trimestre, j'ai fait un tableur pour ça.\n\nVous notez vos encaissements, il calcule cotisations, totaux trimestriels et vous alerte avant les seuils.\nhttps://othmaneziha.gumroad.com/l/cfcmyp",
+  "texte": "Si vous êtes micro-entrepreneur et que vous ne savez jamais combien vous devez à l'URSSAF à la fin du trimestre, j'ai fait un tableur pour ça.\n\nVous notez vos encaissements, il calcule cotisations, totaux trimestriels et vous alerte avant les seuils.\nhttps://othmaneziha.gumroad.com/l/tableur-micro",
   "date": "2026-12-19"
  },
  {
@@ -213,7 +213,7 @@
   "jour": 19,
   "canal": "LinkedIn",
   "action": "",
-  "texte": "Vous démarrez votre micro-entreprise en janvier ? Les 5 choses qui m'auraient fait gagner du temps :\n\n1. Ouvrir un compte bancaire dédié dès le début (obligatoire au-delà de 10 000 € de CA 2 années de suite).\n2. Demander l'ACRE si vous y avez droit.\n3. Choisir déclaration mensuelle ou trimestrielle selon votre rythme.\n4. Noter chaque encaissement le jour même.\n5. Avoir un modèle de facture conforme dès la 1re facture.\n\nPour le 5, c'est gratuit : https://othmaneziha03-max.github.io/facture-micro\nPour le 4, j'ai fait un tableur : https://othmaneziha.gumroad.com/l/cfcmyp",
+  "texte": "Vous démarrez votre micro-entreprise en janvier ? Les 5 choses qui m'auraient fait gagner du temps :\n\n1. Ouvrir un compte bancaire dédié dès le début (obligatoire au-delà de 10 000 € de CA 2 années de suite).\n2. Demander l'ACRE si vous y avez droit.\n3. Choisir déclaration mensuelle ou trimestrielle selon votre rythme.\n4. Noter chaque encaissement le jour même.\n5. Avoir un modèle de facture conforme dès la 1re facture.\n\nPour le 5, c'est gratuit : https://othmaneziha03-max.github.io/facture-micro\nPour le 4, j'ai fait un tableur : https://othmaneziha.gumroad.com/l/tableur-micro",
   "date": "2026-12-25"
  },
  {
@@ -262,7 +262,7 @@
   "jour": 25,
   "canal": "LinkedIn",
   "action": "",
-  "texte": "Déclaration URSSAF du 4e trimestre : vous avez jusqu'au 31 janvier.\n\nLes erreurs que je vois le plus :\n❌ Déclarer le CA facturé au lieu du CA encaissé\n❌ Oublier de déclarer quand on a fait 0 € (c'est obligatoire)\n❌ Mélanger vente et services sur une seule ligne quand on a les deux activités\n\nMon tableur prépare les totaux par trimestre à recopier : https://othmaneziha.gumroad.com/l/cfcmyp\nGuide gratuit avec les taux 2026 : https://othmaneziha03-max.github.io/facture-micro/guides/cotisations-urssaf-micro-entrepreneur-2026.html",
+  "texte": "Déclaration URSSAF du 4e trimestre : vous avez jusqu'au 31 janvier.\n\nLes erreurs que je vois le plus :\n❌ Déclarer le CA facturé au lieu du CA encaissé\n❌ Oublier de déclarer quand on a fait 0 € (c'est obligatoire)\n❌ Mélanger vente et services sur une seule ligne quand on a les deux activités\n\nMon tableur prépare les totaux par trimestre à recopier : https://othmaneziha.gumroad.com/l/tableur-micro\nGuide gratuit avec les taux 2026 : https://othmaneziha03-max.github.io/facture-micro/guides/cotisations-urssaf-micro-entrepreneur-2026.html",
   "date": "2026-12-31"
  },
  {
@@ -297,7 +297,7 @@
   "jour": 30,
   "canal": "X",
   "action": "",
-  "texte": "Rappel : générateur de factures gratuit pour micro-entrepreneurs, mentions 2026 incluses, sans compte.\nhttps://othmaneziha03-max.github.io/facture-micro\n\nEt si vous voulez suivre CA + cotisations URSSAF sans y penser : https://othmaneziha.gumroad.com/l/cfcmyp",
+  "texte": "Rappel : générateur de factures gratuit pour micro-entrepreneurs, mentions 2026 incluses, sans compte.\nhttps://othmaneziha03-max.github.io/facture-micro\n\nEt si vous voulez suivre CA + cotisations URSSAF sans y penser : https://othmaneziha.gumroad.com/l/tableur-micro",
   "date": "2027-01-05"
  }
 ]
