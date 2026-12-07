@@ -1,0 +1,24 @@
+# Chaque matin (8 h, heure de Paris en hiver), ouvre un ticket GitHub avec les posts du jour.
+# GitHub vous l'envoie par e-mail : vous n'avez qu'à copier-coller. Gratuit (dépôt public ou privé).
+name: Rappel promo quotidien
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+jobs:
+  rappel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Préparer le rappel du jour
+        run: python3 promo-auto/rappel.py
+      - name: Ouvrir le ticket
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f rappel-corps.md ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$(cat rappel-titre.txt)" --body-file rappel-corps.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi
