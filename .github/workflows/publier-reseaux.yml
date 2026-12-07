@@ -1,0 +1,21 @@
+# Publie chaque jour à 9 h (Paris) le post suivant de la file sur les comptes FactureMicro.
+# Secrets à créer dans Settings > Secrets and variables > Actions (voir COMPTES-MARQUE.md).
+name: Publier sur les comptes FactureMicro
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier le post du jour
+        env:
+          BLUESKY_IDENTIFIANT: ${{ secrets.BLUESKY_IDENTIFIANT }}
+          BLUESKY_MOT_DE_PASSE_APP: ${{ secrets.BLUESKY_MOT_DE_PASSE_APP }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+          MASTODON_JETON: ${{ secrets.MASTODON_JETON }}
+        run: python3 promo-auto/publier.py
